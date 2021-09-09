@@ -10,6 +10,7 @@ The text data that is defined to the Autonomous Cars is given as input to the "D
 The Dataset created is given as the input for the "Exploring Data Analysis" step which processes the given dataset and generates the ".pickle" file.
 Basically, Pickle in Python is primarily used in serializing and deserializing a Python object structure. In other words, it’s the process of converting a Python object into a byte stream to store it in a file/database, maintain program state across sessions or transport data over the network.
 The pickle file which is created in this step is given as the input to the next "Feature Engineering" step which processes the data and gives out the X-train, Y-train, X-test, and Y-test files which play a major role for the further steps and along with all the data is represented in the graphical format which defines the TF and IDF data.
+![Data Distribution](https://github.com/gajulatejaswini3/5222---Feature-Engineering/blob/main/Data_Distribution.PNG)
 
 
 
