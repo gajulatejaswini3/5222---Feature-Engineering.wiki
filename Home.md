@@ -12,7 +12,11 @@ Basically, Pickle in Python is primarily used in serializing and deserializing a
 The pickle file which is created in this step is given as the input to the next "Feature Engineering" step which processes the data and gives out the X-train, Y-train, X-test, and Y-test files which play a major role for the further steps and along with all the data is represented in the graphical format which defines the TF and IDF data.
 ![Data Distribution](https://github.com/gajulatejaswini3/5222---Feature-Engineering/blob/main/Data_Distribution.PNG)
 
+![Data Length By Category](https://github.com/gajulatejaswini3/5222---Feature-Engineering/blob/main/Data_Length_By_Category.PNG)
 
+![File Classification](https://github.com/gajulatejaswini3/5222---Feature-Engineering/blob/main/File_Classification.PNG)
+
+![Plot Data](https://github.com/gajulatejaswini3/5222---Feature-Engineering/blob/main/Polt_Data.PNG)
 
 The X-train, Y-train, X-test, and Y-test files are given as input to the Model Training step where the output is not generated where in the last step of the entire process of the 4th flow where the two inputs were needed and we have been stuck in that step which is generating the only one value which is generating the problem for the final output.
 
